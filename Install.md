@@ -7,6 +7,7 @@ The install is very simple
 ### Run the install script
 
 `cd cloud9-vnc`
+
 `sudo ./install.sh`
 
 ###  Done
